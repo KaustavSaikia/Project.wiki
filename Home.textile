@@ -13,4 +13,4 @@ Welcome to the Project wiki!
 9) If you get a security warning saying that the authenticity or validity of the software can't be established, click OK.
 10) When the installation completes, restart Eclipse.
 
-URL: "Reference":https://stuff.mit.edu/afs/sipb/project/android/docs/sdk/installing/installing-adt.html
+"Reference":https://stuff.mit.edu/afs/sipb/project/android/docs/sdk/installing/installing-adt.html
